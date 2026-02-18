@@ -1,0 +1,6 @@
+{
+  "whatsapp_api_url": "http://103.119.60.215:3000/send-group",
+  "whatsapp_group": "FOL Monitoring Jene",
+  "pipeline_length_km": 92,
+  "pipeline_diameter_inch": 8
+}
